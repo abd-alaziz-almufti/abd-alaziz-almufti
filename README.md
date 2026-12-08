@@ -2,7 +2,8 @@
 
 <p align='center'>
   <b>Full Stack Developer · Laravel · Next.js</b><br/>
-  Founder &amp; Tech Lead of HealthyLife AI · Open to Backend / Full Stack roles
+  Founder &amp; Tech Lead of HealthyLife AI · Open to Backend / Full Stack roles<br/>
+  عبدالعزيز المفتي · مطوّر Laravel و Next.js من غزة
 </p>
 
 <p align='center'>
@@ -54,5 +55,6 @@ I care about backend work that holds up as it grows: layered architecture, multi
 
 Open to full-time or remote roles as a Backend or Full Stack Developer, and to freelance work.
 
+- Portfolio: [Abdalaziz Almufti, backend developer (عبدالعزيز المفتي)](https://my-portfolio-zeta-three-9gki3si54m.vercel.app/)
 - Email: [abedalmufti@gmail.com](mailto:abedalmufti@gmail.com)
 - LinkedIn: [abdalaziz-almufti](https://www.linkedin.com/in/abdalaziz-almufti-a6a9a53a9/)
