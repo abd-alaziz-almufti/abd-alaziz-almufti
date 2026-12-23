@@ -9,7 +9,7 @@
 <p align='center'>
   <a href='https://www.linkedin.com/in/abdalaziz-almufti-a6a9a53a9/'><img alt='LinkedIn' src='https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white'/></a>
   <a href='mailto:abedalmufti@gmail.com'><img alt='Email' src='https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white'/></a>
-  <a href='https://my-portfolio-zeta-three-9gki3si54m.vercel.app/'><img alt='Portfolio' src='https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge'/></a>
+  <a href='https://abdalaziz-almufti.is-a.dev/'><img alt='Portfolio' src='https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge'/></a>
 </p>
 
 ---
@@ -55,6 +55,6 @@ I care about backend work that holds up as it grows: layered architecture, multi
 
 Open to full-time or remote roles as a Backend or Full Stack Developer, and to freelance work.
 
-- Portfolio: [Abdalaziz Almufti, backend developer (عبدالعزيز المفتي)](https://my-portfolio-zeta-three-9gki3si54m.vercel.app/)
+- Portfolio: [Abdalaziz Almufti, backend developer (عبدالعزيز المفتي)](https://abdalaziz-almufti.is-a.dev/)
 - Email: [abedalmufti@gmail.com](mailto:abedalmufti@gmail.com)
 - LinkedIn: [abdalaziz-almufti](https://www.linkedin.com/in/abdalaziz-almufti-a6a9a53a9/)
