@@ -15,7 +15,7 @@ I'm open to remote backend roles, full-time included, and to freelance backend b
 
 ## Selected work
 
-In every picture, the apricot piece is the backend at work behind the product.
+In every picture, the apricot paper is the backend: the rule at work behind the screen.
 
 <p align="center"><a href="https://abdalaziz-almufti.is-a.dev/work/healthylife-ai"><picture><source media="(max-width: 1011px)" srcset="assets/healthylife-phone.webp 2x" width="408"><img src="assets/healthylife.webp" width="846" alt="HealthyLife AI, live in production: an Arabic-first SaaS platform for nutrition clinics. Read the case study."></picture></a></p>
 
